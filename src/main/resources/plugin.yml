@@ -1,0 +1,17 @@
+name: MkShow
+version: '1.0.0'
+main: com.example.mkshow.MkShowPlugin
+api-version: '1.21'
+description: 在聊天栏展示手持物品
+author: YourName
+
+commands:
+  mkshow:
+    description: 在聊天栏展示你手中的物品
+    usage: /mkshow
+    permission: mkshow.use
+
+permissions:
+  mkshow.use:
+    description: 允许使用 /mkshow 命令
+    default: true
