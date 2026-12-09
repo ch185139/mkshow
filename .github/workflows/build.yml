@@ -1,4 +1,4 @@
- name: Build MkShow Plugin
+name: Build MkShow Plugin
 
 on:
   push:
